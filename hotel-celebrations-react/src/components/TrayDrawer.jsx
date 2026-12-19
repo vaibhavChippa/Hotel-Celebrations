@@ -126,21 +126,12 @@ export default function TrayDrawer() {
           )}
           <input
             type="text"
+            className="tray-note-input"
             value={guestNote}
             onChange={(e) => setGuestNote(e.target.value)}
             placeholder="Your Name & Table / Pickup Note (optional)"
-            style={{
-              width: "100%",
-              padding: "10px 12px",
-              borderRadius: 10,
-              border: "1px solid var(--border-subtle)",
-              background: "#040a0d",
-              color: "var(--text-primary)",
-              marginBottom: 10,
-              fontSize: 13
-            }}
           />
-          <div style={{ display: "grid", gridTemplateColumns: "1fr auto", gap: 8 }}>
+          <div className="tray-footer-actions">
             <button type="button" className="btn btn-whatsapp btn-sm" onClick={handleSendWhatsApp}>
               Send Order on WhatsApp
             </button>

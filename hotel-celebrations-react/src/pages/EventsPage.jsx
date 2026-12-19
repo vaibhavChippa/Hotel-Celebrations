@@ -214,22 +214,14 @@ export default function EventsPage() {
                   </li>
                 )}
               </ul>
-              <div
-                style={{
-                  display: "flex",
-                  justifyContent: "space-between",
-                  alignItems: "center",
-                  paddingTop: 12,
-                  borderTop: "1px solid var(--border-subtle)"
-                }}
-              >
+              <div className="estimate-totals">
                 <div>
                   <small style={{ color: "var(--text-dim)" }}>Estimated Total</small>
                   <div style={{ fontSize: "1.6rem", fontWeight: 700, color: "var(--gold)" }}>
                     {formatINR(estimate.grandTotal)}
                   </div>
                 </div>
-                <div style={{ textAlign: "right" }}>
+                <div className="estimate-per-guest">
                   <small style={{ color: "var(--text-dim)" }}>Approx. Per Guest</small>
                   <div style={{ fontSize: "1.3rem", fontWeight: 700, color: "var(--text-primary)" }}>
                     {formatINR(estimate.perHead)}

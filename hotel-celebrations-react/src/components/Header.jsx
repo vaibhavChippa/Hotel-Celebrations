@@ -38,6 +38,7 @@ export default function Header() {
               <span className="dot" /> Open Daily • Lunch &amp; Dinner
             </span>
             <a
+              className="top-strip-desktop"
               href={`https://www.google.com/maps/search/?api=1&query=${HOTEL_DATA.brand.mapQuery}`}
               target="_blank"
               rel="noopener noreferrer"
@@ -47,8 +48,8 @@ export default function Header() {
           </div>
           <div className="top-strip-items">
             <a href="tel:+918698343333">📞 {HOTEL_DATA.brand.phonePrimary}</a>
-            <a href="tel:02172302888">☎️ {HOTEL_DATA.brand.landline}</a>
-            <a href={`mailto:${HOTEL_DATA.brand.email}`}>✉️ {HOTEL_DATA.brand.email}</a>
+            <a className="top-strip-desktop" href="tel:02172302888">☎️ {HOTEL_DATA.brand.landline}</a>
+            <a className="top-strip-desktop" href={`mailto:${HOTEL_DATA.brand.email}`}>✉️ {HOTEL_DATA.brand.email}</a>
           </div>
         </div>
       </div>
@@ -63,7 +64,7 @@ export default function Header() {
             </span>
           </Link>
 
-          <ul className={`nav-links ${mobileOpen ? "open" : ""}`}>
+          <ul className={`nav-links ${mobileOpen ? "open" : ""}`} id="primary-nav">
             {NAV_ITEMS.map((item) => (
               <li key={item.to}>
                 <NavLink
@@ -78,6 +79,17 @@ export default function Header() {
                 </NavLink>
               </li>
             ))}
+            <li className="mobile-nav-cta">
+              <a
+                className="btn btn-whatsapp btn-sm"
+                style={{ width: "100%" }}
+                target="_blank"
+                rel="noopener noreferrer"
+                href={waUrl("Hello Hotel Celebrations! I would like to reserve a table / enquire.")}
+              >
+                💬 Book Table on WhatsApp
+              </a>
+            </li>
           </ul>
 
           <div className="header-actions">
@@ -87,10 +99,12 @@ export default function Header() {
               onClick={() => setIsTrayOpen(true)}
               aria-label="Open Table Tray"
             >
-              🍽️ Tray <span className="tray-count">{trayCount}</span>
+              <span aria-hidden="true">🍽️</span>
+              <span className="tray-label">Tray</span>
+              <span className="tray-count">{trayCount}</span>
             </button>
             <a
-              className="btn btn-whatsapp btn-sm"
+              className="btn btn-whatsapp btn-sm header-wa-btn"
               target="_blank"
               rel="noopener noreferrer"
               href={waUrl("Hello Hotel Celebrations! I would like to reserve a table / enquire.")}
@@ -102,12 +116,21 @@ export default function Header() {
               className="menu-toggle"
               onClick={() => setMobileOpen((prev) => !prev)}
               aria-label="Toggle menu"
+              aria-expanded={mobileOpen}
+              aria-controls="primary-nav"
             >
               {mobileOpen ? "✕" : "☰"}
             </button>
           </div>
         </div>
       </header>
+      {mobileOpen && (
+        <div
+          className="nav-backdrop"
+          aria-hidden="true"
+          onClick={() => setMobileOpen(false)}
+        />
+      )}
     </>
   );
 }

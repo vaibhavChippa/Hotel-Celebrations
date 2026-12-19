@@ -156,11 +156,11 @@ export default function ContactPage() {
               </button>
             </form>
 
-            <div className="frame-box" style={{ minHeight: 420, display: "flex", flexDirection: "column" }}>
+            <div className="frame-box map-frame">
               <iframe
                 title="Hotel Celebrations Location Map — Jule Solapur"
                 src="https://maps.google.com/maps?q=Sindhu%20Vihar%20Vijapur%20Road%20Jule%20Solapur%20413004&t=&z=15&ie=UTF8&iwloc=&output=embed"
-                style={{ border: 0, width: "100%", flex: 1, minHeight: 360 }}
+                style={{ border: 0, width: "100%", flex: 1, minHeight: 300 }}
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
               />

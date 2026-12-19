@@ -78,11 +78,11 @@ export default function HomePage() {
               </div>
               <div className="hero-metric">
                 <strong>90+</strong>
-                <span>Wines, Spirits &amp; Mocktails</span>
+                <span>Wines &amp; Drinks</span>
               </div>
               <div className="hero-metric">
                 <strong>FSSAI</strong>
-                <span>Certified • Reg. Since 2019</span>
+                <span>Certified • Est. 2019</span>
               </div>
             </div>
           </div>
@@ -97,11 +97,11 @@ export default function HomePage() {
             <div className="spotlight-list">
               {SPOTLIGHT_ITEMS.map((item) => (
                 <div className="spotlight-item" key={item.name}>
-                  <div>
+                  <div className="spotlight-info">
                     <h4>{item.name}</h4>
                     <small>{item.sub}</small>
                   </div>
-                  <div style={{ display: "flex", alignItems: "center", gap: 8 }}>
+                  <div className="spotlight-actions">
                     <span className="spotlight-price">₹{item.price.toLocaleString("en-IN")}</span>
                     <button
                       type="button"
@@ -313,18 +313,18 @@ export default function HomePage() {
             <div className="gold-divider" />
           </div>
 
-          <div className="grid-4">
+          <div className="grid-4 lookbook-grid">
             {LOOKBOOK_CARDS.map((card) => (
               <div
                 key={card.title}
-                className="luxury-card"
-                style={{ padding: 12, cursor: "pointer" }}
+                className="luxury-card lookbook-card"
+                style={{ cursor: "pointer" }}
                 onClick={() => openLightbox(card.src, card.caption)}
               >
                 <img
                   src={card.src}
                   alt={card.title}
-                  style={{ borderRadius: 10, aspectRatio: "1/1", objectFit: "cover" }}
+                  style={{ borderRadius: 10, aspectRatio: "1/1", objectFit: "cover", width: "100%" }}
                 />
                 <p style={{ marginTop: 10, fontSize: 13, color: "var(--gold)", textAlign: "center" }}>{card.title}</p>
               </div>
@@ -337,22 +337,21 @@ export default function HomePage() {
       <section className="section">
         <div className="container">
           <div
-            className="form-card"
+            className="form-card cta-banner"
             style={{
               textAlign: "center",
-              padding: "48px 28px",
               background: "radial-gradient(circle at center, rgba(217,164,65,0.16), var(--bg-card))"
             }}
           >
             <span className="eyebrow">Sindhu Vihar • Vijapur Road • Jule Solapur</span>
-            <h2 style={{ fontSize: "clamp(1.9rem,4vw,3rem)", marginBottom: 14 }}>
+            <h2 style={{ fontSize: "clamp(1.7rem,4vw,3rem)", marginBottom: 14 }}>
               Table, Takeaway, Or A Grand Celebration — We're Ready.
             </h2>
             <p style={{ maxWidth: 640, margin: "0 auto 26px" }}>
               Reach Manager <strong>Ravikant M. Kyadas</strong> directly on WhatsApp or phone for instant table
               reservations, party hall enquiries, and pre-orders.
             </p>
-            <div style={{ display: "flex", flexWrap: "wrap", justifyContent: "center", gap: 14 }}>
+            <div className="cta-actions">
               <a
                 target="_blank"
                 rel="noopener noreferrer"

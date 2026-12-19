@@ -81,16 +81,7 @@ export default function BillSplitterModal() {
           </div>
         </div>
 
-        <div
-          className="voucher-card"
-          style={{
-            display: "flex",
-            flexWrap: "wrap",
-            justifyContent: "space-between",
-            gap: 14,
-            alignItems: "center"
-          }}
-        >
+        <div className="voucher-card splitter-summary">
           <div>
             <div style={{ fontSize: 12, color: "var(--text-dim)" }}>
               Grand Total (incl. GST ₹{Math.round(gstAmt)} + Tip ₹{Math.round(tipAmt)})
@@ -99,7 +90,7 @@ export default function BillSplitterModal() {
               {formatINR(Math.round(grandTotal))}
             </strong>
           </div>
-          <div style={{ textAlign: "right" }}>
+          <div className="splitter-per-guest">
             <div style={{ fontSize: 12, color: "var(--gold)" }}>
               Per Guest ({safeGuests} {safeGuests === 1 ? "person" : "people"})
             </div>
