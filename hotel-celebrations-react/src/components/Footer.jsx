@@ -11,12 +11,14 @@ export default function Footer() {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-col">
-            <Link to="/" className="brand-lockup" style={{ marginBottom: 14 }}>
-              <img className="brand-mark" src="./assets/celebrations-symbol.svg" alt="Hotel Celebrations" />
-              <span className="brand-words">
-                <span className="brand-title">Hotel Celebrations</span>
-                <span className="brand-subtitle">Wine &amp; Dine • Takalikar Group</span>
-              </span>
+            <Link to="/" className="brand-lockup" style={{ marginBottom: 14 }} aria-label="Hotel Celebrations — Wine & Dine Home">
+              <img
+                className="footer-logo-img"
+                src="./assets/celebrations-logo.png"
+                alt="Celebrations Wine & Dine"
+                width="1026"
+                height="489"
+              />
             </Link>
             <p style={{ fontSize: 14, margin: "0 0 12px" }}>
               A venture of <strong>Takalikar Group</strong>, serving Jule Solapur with authentic charcoal tandoor,

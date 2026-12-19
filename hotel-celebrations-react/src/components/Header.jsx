@@ -56,12 +56,14 @@ export default function Header() {
 
       <header className={`site-header ${scrolled ? "scrolled" : ""}`}>
         <div className="container header-inner">
-          <Link to="/" className="brand-lockup" aria-label="Hotel Celebrations Home">
-            <img className="brand-mark" src="./assets/celebrations-symbol.svg" alt="Hotel Celebrations Logo" />
-            <span className="brand-words">
-              <span className="brand-title">Celebrations</span>
-              <span className="brand-subtitle">Wine &amp; Dine • Solapur</span>
-            </span>
+          <Link to="/" className="brand-lockup" aria-label="Hotel Celebrations — Wine & Dine Home">
+            <img
+              className="brand-logo-img"
+              src="./assets/celebrations-logo.png"
+              alt="Celebrations Wine & Dine"
+              width="1026"
+              height="489"
+            />
           </Link>
 
           <ul className={`nav-links ${mobileOpen ? "open" : ""}`} id="primary-nav">
