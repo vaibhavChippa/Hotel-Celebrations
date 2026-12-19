@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Wine, Spirits &amp; Mocktails Lounge | Hotel Celebrations</title>
+  <meta name="description" content="Explore the Hotel Celebrations Wine &amp; Bar Lounge: 26+ Scotches, Whiskies, Vodka, Rum, Gin, Sula &amp; Shiraz Wines, Cocktails, Beers &amp; Zero-Proof Mocktails." />
+  <link rel="icon" type="image/svg+xml" href="assets/celebrations-symbol.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">The Celebrations Lounge</span>
+      <h1>Wine, Spirits &amp; Mocktails</h1>
+      <p>Complete pour-by-pour pricing (30ml, 60ml, 90ml, 180ml &amp; 750ml bottles), craft cocktails, chilled beers, and refreshing family-friendly mocktails.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span style="color:var(--gold);">Wine &amp; Bar</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Unique Feature: Find Your Perfect Pour & Pairing -->
+      <div class="form-card" style="margin-bottom:44px;">
+        <div class="split-grid" style="gap:28px;">
+          <div>
+            <span class="eyebrow">Unique Lounge Concierge</span>
+            <h2 style="font-size:2rem; margin-bottom:10px;">Find Your Perfect Pour &amp; Tandoor Pairing</h2>
+            <p style="font-size:14px; margin-bottom:18px;">Select your mood for tonight and we will recommend an ideal drink from our bar paired with a signature dish from our kitchen.</p>
+            <div class="filter-pills">
+              <button type="button" class="pill-btn" data-mood-pick="smoky">🥃 Smoky &amp; Bold</button>
+              <button type="button" class="pill-btn" data-mood-pick="refreshing">🍹 Fresh &amp; Zero-Proof</button>
+              <button type="button" class="pill-btn" data-mood-pick="classic">🍷 Wine &amp; Dine Classic</button>
+              <button type="button" class="pill-btn" data-mood-pick="party">🎉 High-Spirit Party</button>
+            </div>
+          </div>
+          <div id="moodOutput">
+            <div class="voucher-card" style="margin-top:0;">
+              <p style="font-size:14px; color:var(--text-muted); margin:0;">Tap any mood button on the left to unlock a curated Hotel Celebrations pairing recommendation.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Search & Filter Bar -->
+      <div class="menu-toolbar">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="barSearchInput" placeholder="Search Scotch, Sula, Mojito, Guava Chilly, Budweiser..." />
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="pill-btn active" data-bar-filter="all">All Lounge</button>
+          <button type="button" class="pill-btn" data-bar-filter="mocktails">🥤 Mocktails</button>
+          <button type="button" class="pill-btn" data-bar-filter="cocktails">🍸 Cocktails</button>
+          <button type="button" class="pill-btn" data-bar-filter="wine">🍷 Wines</button>
+          <button type="button" class="pill-btn" data-bar-filter="scotch">🥃 Scotch</button>
+          <button type="button" class="pill-btn" data-bar-filter="whisky">🥃 Whisky</button>
+          <button type="button" class="pill-btn" data-bar-filter="spirits">🍸 Vodka/Rum/Gin</button>
+          <button type="button" class="pill-btn" data-bar-filter="beer">🍺 Beer</button>
+        </div>
+      </div>
+
+      <!-- Bar Tables Mount -->
+      <div id="barCatalogMount"></div>
+
+      <!-- Printed Bar Card & Responsible Notice -->
+      <div class="luxury-card" style="margin-top:36px; display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:18px;">
+        <div>
+          <h4 style="font-size:1.2rem; margin-bottom:4px;">Responsible Hospitality Notice</h4>
+          <p style="font-size:13.5px; color:var(--text-dim);">Alcoholic beverages are served strictly to guests of legal drinking age (21+ / as per Maharashtra Excise norms). Zero-proof Mocktails &amp; Shakes are available for all guests.</p>
+        </div>
+        <button type="button" class="btn btn-outline btn-sm" onclick="HC.openLightbox('assets/menu-bar.jpg', 'Hotel Celebrations — Printed Wine &amp; Bar Menu Card')">
+          View Printed Bar Card
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

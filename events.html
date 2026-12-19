@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Events, Celebrations &amp; Table Booking | Hotel Celebrations</title>
+  <meta name="description" content="Plan birthdays, anniversaries, family feasts &amp; corporate dinners at Hotel Celebrations, Jule Solapur. Use our live Party Budget Planner &amp; reserve tables on WhatsApp." />
+  <link rel="icon" type="image/svg+xml" href="assets/celebrations-symbol.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Host Your Special Moments</span>
+      <h1>Events, Parties &amp; Reservations</h1>
+      <p>True to our name—Hotel Celebrations is tailored for birthday dinners, anniversaries, kitty parties, and corporate team evenings in Jule Solapur.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span style="color:var(--gold);">Events &amp; Parties</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Party & Feast Cost Estimator -->
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Unique Planning Tool</span>
+        <h2>Interactive Party &amp; Feast Budget Planner</h2>
+        <p>Estimate your celebration cost instantly using Hotel Celebrations' real Half &amp; Full Handis, Tandoori Platters, and Roti Ki Tokari rates.</p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <div class="split-grid" style="align-items:start;">
+        <div class="form-card">
+          <div class="form-grid">
+            <div class="form-group full">
+              <label for="partyType">Occasion Type</label>
+              <select id="partyType">
+                <option value="Birthday Celebration">🎂 Birthday Celebration</option>
+                <option value="Anniversary Dinner">💍 Anniversary Dinner</option>
+                <option value="Family Get-Together">👨‍👩‍👧‍👦 Family Get-Together</option>
+                <option value="Corporate Meet & Dinner">💼 Corporate Meet &amp; Dinner</option>
+                <option value="Friends Reunion">🥂 Friends Reunion</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="partyGuests">Estimated Guest Count: <strong id="partyGuestVal" style="color:var(--text-primary); font-size:15px;">20</strong> Guests</label>
+              <input type="range" id="partyGuests" min="10" max="150" step="5" value="20" style="accent-color:var(--gold); padding:0;" />
+            </div>
+
+            <div class="form-group">
+              <label for="partyStyle">Menu Feast Style</label>
+              <select id="partyStyle">
+                <option value="veg">Pure Vegetarian Feast</option>
+                <option value="mixed" selected>Mixed (Veg + Non-Veg Handis)</option>
+                <option value="nonveg">Grand Non-Veg &amp; Biryani Feast</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="partyDrinks">Beverage Add-On</label>
+              <select id="partyDrinks">
+                <option value="none">Food Only (À la carte drinks)</option>
+                <option value="mocktails" selected>Welcome Mocktails (~₹170/guest)</option>
+                <option value="bar">Lounge Cocktails / Spirits (~₹550/guest)</option>
+              </select>
+            </div>
+
+            <div class="form-group full">
+              <label for="partyDate">Preferred Date</label>
+              <input type="date" id="partyDate" />
+            </div>
+          </div>
+        </div>
+
+        <div class="form-card" id="partySummaryBox"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Table Reservation Form -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-heading">
+        <span class="eyebrow">Instant Table Concierge</span>
+        <h2>Reserve A Table Directly On WhatsApp</h2>
+        <p>Fill out your dining preferences and send your request directly to Manager Ravikant M. Kyadas (+91 86983 43333).</p>
+        <div class="gold-divider"></div>
+      </div>
+
+      <form class="form-card" id="tableReserveForm" style="max-width:780px; margin:0 auto;">
+        <div class="form-grid">
+          <div class="form-group">
+            <label for="resName">Guest Name</label>
+            <input type="text" id="resName" name="name" required placeholder="e.g., Rohit Sharma" />
+          </div>
+          <div class="form-group">
+            <label for="resPhone">Mobile Number</label>
+            <input type="tel" id="resPhone" name="phone" required placeholder="10-digit mobile number" />
+          </div>
+          <div class="form-group">
+            <label for="resGuests">Number of Guests</label>
+            <input type="number" id="resGuests" name="guests" min="1" max="100" value="4" required />
+          </div>
+          <div class="form-group">
+            <label for="resDate">Date</label>
+            <input type="date" id="resDate" name="date" required />
+          </div>
+          <div class="form-group">
+            <label for="resSession">Dining Session</label>
+            <select id="resSession" name="session">
+              <option value="Lunch">Lunch (Afternoon)</option>
+              <option value="Dinner" selected>Dinner (Evening)</option>
+              <option value="Late Evening Lounge">Late Evening Lounge</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="resZone">Seating Preference</label>
+            <select id="resZone" name="zone">
+              <option value="Family Dining Section">Family Dining Section</option>
+              <option value="Wine & Dine Lounge">Wine &amp; Dine Lounge</option>
+              <option value="Group Celebration Table">Group Celebration Table</option>
+            </select>
+          </div>
+          <div class="form-group full">
+            <label for="resNotes">Special Requests (Optional)</label>
+            <textarea id="resNotes" name="notes" rows="3" placeholder="Birthday cake table, Jain preparation, or preferred dishes..."></textarea>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-whatsapp" style="width:100%; margin-top:20px;">
+          💬 Send Table Booking to WhatsApp
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Play &amp; Win Rewards | Hotel Celebrations — Wine &amp; Dine</title>
+  <meta name="description" content="Spin the Hotel Celebrations Wheel or roll our Lucky Dice to unlock dine-in perks and voucher codes claimable on WhatsApp." />
+  <link rel="icon" type="image/svg+xml" href="assets/celebrations-symbol.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Celebration Rewards</span>
+      <h1>Play &amp; Win Perks</h1>
+      <p>Spin the Celebration Wheel or roll the Lucky Dice before your visit to unlock an instant dine-in perk code for your table.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span style="color:var(--gold);">Play &amp; Win</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="wheel-stage">
+        <div class="wheel-box">
+          <div class="wheel-pointer"></div>
+          <canvas id="celebrationWheel" width="360" height="360"></canvas>
+          <button type="button" class="btn btn-gold" id="spinWheelBtn" style="margin-top:22px;">
+            🎡 Spin The Celebration Wheel
+          </button>
+        </div>
+
+        <div>
+          <span class="eyebrow">Your Active Reward</span>
+          <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem); margin-bottom:14px;">Win &amp; Redeem At Your Table</h2>
+          <p style="margin-bottom:18px;">
+            Every spin or dice roll saves a unique <strong>CELEB-XXXX</strong> code directly to your browser and automatically attaches it when you send your Table Tray order via WhatsApp.
+          </p>
+
+          <div id="wheelResultBox"></div>
+
+          <!-- Lucky Dice Card -->
+          <div class="luxury-card" style="margin-top:24px; text-align:center;">
+            <h3 style="font-size:1.45rem;">🎲 Or Roll The Celebration Dice</h3>
+            <p style="font-size:13.5px; margin-top:6px;">Roll a 5 or 6 for a Royal Sundae / Mocktail Upgrade!</p>
+            <div class="dice-display" id="diceDisplay">🎲</div>
+            <div>
+              <button type="button" class="btn btn-outline" id="rollDiceBtn">Roll Lucky Dice</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Food Menu | Hotel Celebrations — Wine &amp; Dine, Solapur</title>
+  <meta name="description" content="Explore the complete Hotel Celebrations food menu: Veg &amp; Non-Veg Tandoor Starters, Tandoor Ka Khazana, Maharashtrian &amp; Indian Curries, Sea Food, Dum Biryani, Jawari Roti &amp; Desserts." />
+  <link rel="icon" type="image/svg+xml" href="assets/celebrations-symbol.svg" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="siteHeaderMount"></div>
+
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">Fresh From Our Kitchen</span>
+      <h1>Complete Food Menu</h1>
+      <p>Search across 145+ dishes, filter by Veg, Non-Veg, Egg, or Chef Specials, and shortlist dishes into your Table Tray for instant WhatsApp ordering.</p>
+      <div class="breadcrumb">
+        <a href="index.html">Home</a> <span>/</span> <span style="color:var(--gold);">Food Menu</span>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <!-- Toolbar -->
+      <div class="menu-toolbar">
+        <div class="search-box">
+          <span>🔍</span>
+          <input type="text" id="menuSearchInput" placeholder="Search dishes (e.g., Paneer, Mutton, Biryani, Jawari, Surmai)..." />
+        </div>
+        <div class="filter-pills">
+          <button type="button" class="pill-btn active" data-diet-filter="all">All Dishes</button>
+          <button type="button" class="pill-btn" data-diet-filter="veg">🟢 Pure Veg</button>
+          <button type="button" class="pill-btn" data-diet-filter="nonveg">🔴 Non-Veg</button>
+          <button type="button" class="pill-btn" data-diet-filter="egg">🟡 Egg</button>
+          <button type="button" class="pill-btn" data-diet-filter="special">⭐ Chef Specials</button>
+        </div>
+      </div>
+
+      <!-- Category Quick-Jump -->
+      <div class="category-jump" id="categoryJumpMount"></div>
+
+      <!-- Menu Categories Mount -->
+      <div id="menuContainer"></div>
+
+      <!-- Printed Menu Card Reference -->
+      <div class="section-heading" style="margin-top:64px;">
+        <span class="eyebrow">Original Printed Cards</span>
+        <h2>Prefer Viewing The Printed Menu?</h2>
+        <p>Tap either menu sheet below to inspect full resolution.</p>
+      </div>
+      <div class="grid-2">
+        <div class="luxury-card" style="padding:14px; cursor:pointer;" onclick="HC.openLightbox('assets/menu-main-course.jpg', 'Hotel Celebrations — Main Course &amp; Starters Card')">
+          <img src="assets/menu-main-course.jpg" alt="Main Course Menu Sheet" style="border-radius:10px;">
+        </div>
+        <div class="luxury-card" style="padding:14px; cursor:pointer;" onclick="HC.openLightbox('assets/menu-specials.jpg', 'Hotel Celebrations — Roti, Rice, Desserts &amp; Tandoor Ka Khazana')">
+          <img src="assets/menu-specials.jpg" alt="Specials Menu Sheet" style="border-radius:10px;">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="siteFooterMount"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
